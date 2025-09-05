@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music-Player:"Raagam"</title>
+    <style>
+        body{
+            background-image: url("images/ss.png");
+            background-size: cover;       /* make image cover the box */
+            background-position: center;  /* center the image */
+            background-repeat: no-repeat; 
+        }
+        h1{
+            color: white;
+        }
+        #container {
+            display: flex;
+            flex-direction: row;
+            gap: 10px; /* space between boxes */
+            flex-wrap: wrap; /* wrap if screen is small */
+            padding: 30px;
+        }
+
+        #container > div {
+            height: 100px;
+            width: 300px;
+            border: 5px solid rgb(255, 255, 255);
+            text-align: center;
+            font-size: 1.2rem;
+            -webkit-text-stroke: 1.2px black;
+            background-image: url("images/ss copy.jpg");
+            background-size: cover;       /* make image cover the box */
+            background-position: center;  /* center the image */
+            background-repeat: no-repeat; /* don’t repeat */
+            color: rgb(255, 255, 255);                
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Select your language!</h1>
+
+    <div id="container">
+    
+        <div id="one"><a href="Kannada.html"><h1>KANNADA</h1></div></a>
+        <div id="two"><a href="telugu.html"><h1><p>TELUGU</p></h1></div></a>
+        <div id="three"><a href="tamil.html"><h1>TAMIL</h1></div></a>
+        <div id="four"><a href="malayalam.html"><h1>MALAYALM</h1></div></a>
+        <div id="five"><a href="hindi.html"><h1>HINDI</h1></div></a>
+        <div id="six"><a href="english.html"><h1>ENGLISH</h1></div></a>
+
+    </div>
+
+
+    
+</body>
+</html>
