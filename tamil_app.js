@@ -4,16 +4,16 @@ let next = document.querySelector("#next");
 let prev = document.querySelector("#prev");
 
 
-let audio = ["ta_aud/1.mp3","ta_aud/2.mp3","ta_aud/3.mp3","ta_aud/4.mp3","ta_aud/5.mp3","ta_aud/6.mp3","ta_aud/7.mp3","ta_aud/9.mp3","ta_aud/10.mp3","ta_aud/11.mp3","ta_aud/12.mp3","ta_aud/13.mp3"];
+let audio = ["ta_aud/1.mp3","ta_aud/6.mp3","ta_aud/10.mp3"];
 let curr = 0;
-let text = ["Vazhithunaiye","Golden Sparrow"," Why This Kolaveri Di?","Rowdy Baby","Megham Karukatha","Snehitane Snehitane","kangal irandal","Adiyae","Hey Minnale","Vaa Vaathi","Aasa Kooda","Anbae Peranbae"];
+let text = ["Vazhithunaiye","Snehitane Snehitane","Hey Minnale"];
 let songName = document.querySelector("#ii");
 songName.textContent = text[curr];
 
 let aud = document.querySelector("#aud");
 aud.src = audio[curr];
 
-let image = ["ta_img/1.jpg","ta_img/2.jpg","ta_img/3.jpg","ta_img/4.jpg","ta_img/5.jpg","ta_img/6.jpg","ta_img/7.jpg","ta_img/9.jpeg","ta_img/10.webp","ta_img/11.jpeg","ta_img/12.webp","ta_img/13.jpeg"];
+let image = ["ta_img/1.jpg","ta_img/6.jpg","ta_img/10.webp"];
 let img = document.querySelector("#imgg");
 img.src = image[curr];
 

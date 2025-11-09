@@ -4,16 +4,16 @@ let next = document.querySelector("#next");
 let prev = document.querySelector("#prev");
 
 
-let audio = ["h_aud/1.mp3","h_aud/2.mp3","h_aud/3.mp3","h_aud/4.mp3"];
+let audio = ["h_aud/1.mp3","h_aud/2.mp3","h_aud/3.mp3"];
 let curr = 0;
-let text = ["Nadaaniyan","Kesaria","Heeriye Aaaa","KHAIRIYAT"];
+let text = ["Nadaaniyan","Kesaria","Heeriye Aaaa"];
 let songName = document.querySelector("#ii");
 songName.textContent = text[curr];
 
 let aud = document.querySelector("#aud");
 aud.src = audio[curr];
 
-let image = ["h_img/1.jpeg","h_img/2.jpg","h_img/3.jpg","h_img/4.jpg"];
+let image = ["h_img/1.jpeg","h_img/2.jpg","h_img/3.jpg"];
 let img = document.querySelector("#imgg");
 img.src = image[curr];
 
